@@ -42,7 +42,7 @@ setup(name='polyaxon',
           'reinforcement-learning'
       ],
       install_requires=[
-           "celery==4.1.0",
+           "celery==5.2.2",
            "Django==1.11.7",
            "django-cors-headers==2.1.0",
            "djangorestframework==3.7.0",
