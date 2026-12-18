@@ -59,7 +59,7 @@ setup(name='polyaxon',
            "six==1.11.0",
            "Unipath==1.1",
            "uWSGI==2.0.15",
-           "websockets==3.4",
+           "websockets==9.1",
       ],
       classifiers=[
           'Programming Language :: Python',
