@@ -58,7 +58,7 @@ setup(name='polyaxon',
            "sanic==0.6.0",
            "six==1.11.0",
            "Unipath==1.1",
-           "uWSGI==2.0.15",
+           "uWSGI==2.0.22",
            "websockets==3.4",
       ],
       classifiers=[
